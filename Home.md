@@ -1,7 +1,4 @@
-Welcome to the storybook-road-library wiki!
-
-
-Sprint Planning Roadmap
+**Sprint Planning Roadmap**
 
 Sprint 1
 
