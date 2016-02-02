@@ -3,12 +3,13 @@
 **Sprint 1**
 
 Kickoff 
-  +Concept: StoryBook Road - Teach reading and vocabulary through a story style game  
-+Roadmap: Sprints 1 - 8 
-Drawings: Concept Drawings and Sprint 1 presentation
-Technology selections: HTML and Javascript, MongoDB, Node
-Feasibility: Attainable with focus
-Collaboration Site: Using Asana, but backing up on Git Hub
+
+Concept: StoryBook Road - Teach reading and vocabulary through a story style game    
+Roadmap: Sprints 1 - 8     
+Drawings: Concept Drawings and Sprint 1 presentation    
+Technology selections: HTML and Javascript, MongoDB, Node    
+Feasibility: Attainable with focus    
+Collaboration Site: Using Asana, but backing up on Git Hub    
 
 
 **Sprint 2 - Ends Jan 16, 2016**
