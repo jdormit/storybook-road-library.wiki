@@ -17,11 +17,9 @@ Collaboration Site: Using Asana, but backing up on Git Hub
 Scope/Plan: Through Sprint 3
 Preliminary Designs
 User Stories: 
-More detailed drawings of concept: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixOEtWaUlpRU0wQVU
-
-Collect Digital Images: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixa2FEQWNmZTZNWlE
-
-User Stories: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixaGUzRUwzUEo5S3M
+More detailed drawings of concept: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixOEtWaUlpRU0wQVU    
+Collect Digital Images: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixa2FEQWNmZTZNWlE    
+User Stories: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixaGUzRUwzUEo5S3M     
 
 
 **Sprint 3 - Ends Feb 2, 2016**
