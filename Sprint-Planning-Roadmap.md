@@ -69,7 +69,7 @@ Teacher View Scores story
 
 **Sprint 8 (Ends with Final Release)**
 
-R3 Goals: polished release, user documentation, all stories
-User Documentation
+R3 Goals: polished release, user documentation, all stories      
+User Documentation      
 Facebook Integration 
 
