@@ -1,5 +1,5 @@
 # **Storybook Road**
-## **Learning Words Through Fairy Tales**
+## A browser app that teaches kids grades 1-5 spelling and grammar with an interactive storybook.
 
 
 ### **Project Overview**
