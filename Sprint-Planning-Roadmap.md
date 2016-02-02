@@ -1,6 +1,6 @@
 ##**Sprint Planning Roadmap**
 
-Sprint 1
+**Sprint 1**
 
 Kickoff 
 Concept: StoryBook Road - Teach reading and vocabulary through a story style game
