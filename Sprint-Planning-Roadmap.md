@@ -39,10 +39,10 @@ Word Database/CSV Files
 
 **Sprint 4  - Ends with R1 - Feb 23, 2016**
 
-Second Level Game Puzzle Prototype 
-R1 Goals: MongoDB & Node working together 
-Basic game animations
-Decision on AWS deployment
+Second Level Game Puzzle Prototype     
+R1 Goals: MongoDB & Node working together      
+Basic game animations         
+Decision on AWS deployment       
 
 
 **Sprint 5 - Ends Feb 29, 2016**
