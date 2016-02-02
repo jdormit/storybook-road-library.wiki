@@ -47,23 +47,23 @@ Decision on AWS deployment
 
 **Sprint 5 - Ends Feb 29, 2016**
 
-Third Level Game Puzzle Prototype 
-Integrate Server and Database and build puzzle 2
+Third Level Game Puzzle Prototype      
+Integrate Server and Database and build puzzle 2       
 
 
 
 **Sprint 6  - Ends with R2 - Mar 29, 2016**
 
-Fourth Level Game Puzzle Prototype 
-R2 Goals: user login/logout, new teacher, add student, play game, save score
-Teacher Add Student story
-Student vs Teacher Roles
+Fourth Level Game Puzzle Prototype       
+R2 Goals: user login/logout, new teacher, add student, play game, save score        
+Teacher Add Student story       
+Student vs Teacher Roles       
 
 
 **Sprint 7 Ends Apr 14, 2016**
 
-Fifth Level Game Puzzle Prototype 
-Teacher View Scores story
+Fifth Level Game Puzzle Prototype        
+Teacher View Scores story      
 
 
 
