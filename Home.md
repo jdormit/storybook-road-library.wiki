@@ -2,7 +2,7 @@
 ## **Learning Words Through Fairy Tales**
 
 
-## **Project Overview**
+### **Project Overview**
 
 -Story building game - player must use certain parts of speech/words, but the story builds dynamically based on their input
 
@@ -13,7 +13,7 @@
 -Each puzzle results in the line of the story for that page
 
 
-##  **Usage Model**
+###  **Usage Model**
 -Students are sorted by teacher and by difficulty category (in a database)
 
 -Students and teachers both have profiles (username and password, maybe sorted by class)
