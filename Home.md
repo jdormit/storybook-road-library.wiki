@@ -1,73 +1,20 @@
-**Sprint Planning Roadmap**
-
-Sprint 1
-
-Kickoff 
-Concept: StoryBook Road - Teach reading and vocabulary through a story style game
-Roadmap: Sprints 1 - 8 
-Drawings: Concept Drawings and Sprint 1 presentation
-Technology selections: HTML and Javascript, MongoDB, Node
-Feasibility: Attainable with focus
-Collaboration Site: Using Asana, but backing up on Git Hub
+Storybook Road
+Learning Words Through Fairy Tales
 
 
-**Sprint 2 - Ends Jan 16, 2016**
+Project Overview
 
-Scope/Plan: Through Sprint 3
-Preliminary Designs
-User Stories: 
-More detailed drawings of concept: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixOEtWaUlpRU0wQVU
-Collect Digital Images: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixa2FEQWNmZTZNWlE
-User Stories: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixaGUzRUwzUEo5S3M
+-Story building game - player must use certain parts of speech/words, but the story builds dynamically based on their input
+-Game organized into levels - each level is a separate story
+-Levels have a series of puzzles - the puzzles reflect the story such that solving the puzzle advances the story to the next scene
+-Each puzzle results in the line of the story for that page
 
 
-**Sprint 3 - Ends Feb 2, 2016**
-
-Technology Prototyping
-Development Environments: GitHub
-Build tools
-Deployment server: Node, Mongo, with discussion of AWS deployment
-Prototyping mongodb
-Prototyping javascript/CSS3/HTML5 
-Prototyping Animation: FreshPaint paired with Animator
-First Level Game Puzzle Prototype 
-Word Database/CSV Files
-
-
-**Sprint 4  - Ends with R1 - Feb 23, 2016**
-
-Second Level Game Puzzle Prototype 
-R1 Goals: MongoDB & Node working together 
-Basic game animations
-Decision on AWS deployment
-
-
-**Sprint 5 - Ends Feb 29, 2016**
-
-Third Level Game Puzzle Prototype 
-Integrate Server and Database and build puzzle 2
-
-
-
-**Sprint 6  - Ends with R2 - Mar 29, 2016**
-
-Fourth Level Game Puzzle Prototype 
-R2 Goals: user login/logout, new teacher, add student, play game, save score
-Teacher Add Student story
-Student vs Teacher Roles
-
-
-**Sprint 7 Ends Apr 14, 2016**
-
-Fifth Level Game Puzzle Prototype 
-Teacher View Scores story
-
-
-
-**Sprint 8 (Ends with Final Release)**
-
-R3 Goals: polished release, user documentation, all stories
-User Documentation
-Facebook Integration 
-
-
+Usage Model
+-Students are sorted by teacher and by difficulty category (in a database)
+-Students and teachers both have profiles (username and password, maybe sorted by class)
+-Students log on and are immediately presented with the story they are working on or an opportunity to start a new story
+-Teachers log on to a teacher portal where they can assign students’ categories, which determines the difficulty level of the puzzles presented to each students
+-Teachers can also track student’s performance
+-Metrics: Time to complete puzzle, number of attempts to complete puzzle
+-Teachers can directly review students’ puzzle answers and change the assigned grade if they feel that is necessary
