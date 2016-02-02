@@ -27,15 +27,14 @@ https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixaGUzRUwzUEo5S3M
 
 **Sprint 3 - Ends Feb 2, 2016**
 
-Technology Prototyping
-Development Environments: GitHub
-Build tools
-Deployment server: Node, Mongo, with discussion of AWS deployment
-Prototyping mongodb
-Prototyping javascript/CSS3/HTML5 
-Prototyping Animation: FreshPaint paired with Animator
-First Level Game Puzzle Prototype 
-Word Database/CSV Files
+Technology Prototyping    
+Development Environments: GitHub Build tools    
+Deployment server: Node, Mongo, with discussion of AWS deployment    
+Prototyping mongodb      
+Prototyping javascript/CSS3/HTML5       
+Prototyping Animation: FreshPaint paired with Animator    
+First Level Game Puzzle Prototype      
+Word Database/CSV Files      
 
 
 **Sprint 4  - Ends with R1 - Feb 23, 2016**
