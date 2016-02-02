@@ -1,4 +1,4 @@
-![Student Home Page](https://drive.google.com/file/d/0BxROmlwK2yixV3l2V2lFbVdZVkE/view?usp=sharing)
+![Student Home Page](https://drive.google.com/a/renovartium.com/file/d/0BxROmlwK2yixV3l2V2lFbVdZVkE/view)
 
 ![Teacher Home Page](https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixOEtWaUlpRU0wQVU)
 
