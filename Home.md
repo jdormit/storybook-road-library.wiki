@@ -11,7 +11,7 @@ Feasibility: Attainable with focus
 Collaboration Site: Using Asana, but backing up on Git Hub
 
 
-Sprint 2 - Ends Jan
+**Sprint 2 - Ends Jan 16, 2016**
 
 Scope/Plan: Through Sprint 3
 Preliminary Designs
@@ -21,7 +21,7 @@ Collect Digital Images: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yix
 User Stories: https://drive.google.com/drive/u/0/folders/0BxROmlwK2yixaGUzRUwzUEo5S3M
 
 
-Sprint 3 - Ends Feb 2, 2016
+**Sprint 3 - Ends Feb 2, 2016**
 
 Technology Prototyping
 Development Environments: GitHub
@@ -34,7 +34,7 @@ First Level Game Puzzle Prototype
 Word Database/CSV Files
 
 
-Sprint 4  - Ends with R1 - Feb 23, 2016
+**Sprint 4  - Ends with R1 - Feb 23, 2016**
 
 Second Level Game Puzzle Prototype 
 R1 Goals: MongoDB & Node working together 
@@ -42,14 +42,14 @@ Basic game animations
 Decision on AWS deployment
 
 
-Sprint 5 - Ends Feb 29, 2016
+**Sprint 5 - Ends Feb 29, 2016**
 
 Third Level Game Puzzle Prototype 
 Integrate Server and Database and build puzzle 2
 
 
 
-Sprint 6  - Ends with R2 - Mar 29, 2016
+**Sprint 6  - Ends with R2 - Mar 29, 2016**
 
 Fourth Level Game Puzzle Prototype 
 R2 Goals: user login/logout, new teacher, add student, play game, save score
@@ -57,14 +57,14 @@ Teacher Add Student story
 Student vs Teacher Roles
 
 
-Sprint 7 Ends Apr 14, 2016
+**Sprint 7 Ends Apr 14, 2016**
 
 Fifth Level Game Puzzle Prototype 
 Teacher View Scores story
 
 
 
-Sprint 8 (Ends with Final Release)
+**Sprint 8 (Ends with Final Release)**
 
 R3 Goals: polished release, user documentation, all stories
 User Documentation
